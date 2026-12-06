@@ -1,24 +1,24 @@
 {
-  "eligible_events": 12,
-  "game_line_rows": 1114,
+  "eligible_events": 2,
+  "game_line_rows": 250,
   "game_regions": [
     "us"
   ],
-  "generated_at": "2026-12-04T08:56:12.708114+00:00",
+  "generated_at": "2026-12-06T21:49:15.345114+00:00",
   "lookahead_hours": 72,
   "markets": [
     "player_rush_yds",
     "player_reception_yds"
   ],
-  "player_prop_rows": 3185,
+  "player_prop_rows": 776,
   "prop_regions": [
     "us",
     "us_dfs"
   ],
   "quota": {
     "requests_last": "4",
-    "requests_remaining": "442",
-    "requests_used": "58"
+    "requests_remaining": "431",
+    "requests_used": "69"
   },
   "season": 2026,
   "sheet_webhook_configured": false,
