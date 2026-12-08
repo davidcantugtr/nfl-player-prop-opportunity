@@ -1,17 +1,9 @@
 [
   {
-    "away_team": "Houston Texans",
-    "commence_time": "2026-12-07T01:20:00Z",
-    "home_team": "Pittsburgh Steelers",
-    "id": "26bf8e165d2d273ed0772a355f07ab16",
-    "sport_key": "americanfootball_nfl",
-    "sport_title": "NFL"
-  },
-  {
-    "away_team": "Dallas Cowboys",
-    "commence_time": "2026-12-08T01:15:00Z",
-    "home_team": "Seattle Seahawks",
-    "id": "0db4646c964ecdff19957373fe707546",
+    "away_team": "Minnesota Vikings",
+    "commence_time": "2026-12-11T01:15:00Z",
+    "home_team": "New England Patriots",
+    "id": "01548e41e7ba5318bb25c9bc2a32f73d",
     "sport_key": "americanfootball_nfl",
     "sport_title": "NFL"
   }
