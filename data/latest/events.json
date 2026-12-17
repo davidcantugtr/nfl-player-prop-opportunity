@@ -6,5 +6,85 @@
     "id": "790af233087803c297861901ffa271d7",
     "sport_key": "americanfootball_nfl",
     "sport_title": "NFL"
+  },
+  {
+    "away_team": "Seattle Seahawks",
+    "commence_time": "2026-12-19T22:00:00Z",
+    "home_team": "Philadelphia Eagles",
+    "id": "171aba127aaad3dcbe32a02fc194eb32",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Chicago Bears",
+    "commence_time": "2026-12-20T01:20:00Z",
+    "home_team": "Buffalo Bills",
+    "id": "784568b1df055bf7eb8780c110d5e910",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Atlanta Falcons",
+    "commence_time": "2026-12-20T18:00:00Z",
+    "home_team": "Washington Commanders",
+    "id": "5931eee49f5f2656a5344e1388a68816",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Baltimore Ravens",
+    "commence_time": "2026-12-20T18:00:00Z",
+    "home_team": "Pittsburgh Steelers",
+    "id": "2f4b1899c1c278947920e0254b682d90",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Cincinnati Bengals",
+    "commence_time": "2026-12-20T18:00:00Z",
+    "home_team": "Carolina Panthers",
+    "id": "000fc688beb4fc004ecdad115d9adb1c",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Cleveland Browns",
+    "commence_time": "2026-12-20T18:00:00Z",
+    "home_team": "New York Giants",
+    "id": "1cb23c83ae4af84cffcdae6b31d06e83",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Miami Dolphins",
+    "commence_time": "2026-12-20T18:00:00Z",
+    "home_team": "Green Bay Packers",
+    "id": "99719df35bc2efdcc72096f865ed8841",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Jacksonville Jaguars",
+    "commence_time": "2026-12-20T18:00:00Z",
+    "home_team": "Houston Texans",
+    "id": "29211b6e78461220a2833184233f70e5",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Indianapolis Colts",
+    "commence_time": "2026-12-20T18:00:00Z",
+    "home_team": "Tennessee Titans",
+    "id": "3b696c07ff6a1ef461d023a73db17584",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "New Orleans Saints",
+    "commence_time": "2026-12-20T18:00:00Z",
+    "home_team": "Tampa Bay Buccaneers",
+    "id": "e15a91cebf3480ff0b93b4fbacb09797",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
   }
 ]
