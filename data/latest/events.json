@@ -1,41 +1,9 @@
 [
   {
-    "away_team": "New York Jets",
-    "commence_time": "2026-12-20T21:05:00Z",
-    "home_team": "Arizona Cardinals",
-    "id": "d8cd12e7684fa2aa39f5b188ef6e62e0",
-    "sport_key": "americanfootball_nfl",
-    "sport_title": "NFL"
-  },
-  {
-    "away_team": "Dallas Cowboys",
-    "commence_time": "2026-12-20T21:25:00Z",
-    "home_team": "Los Angeles Rams",
-    "id": "77396e9d565860fbfd05779028223a8a",
-    "sport_key": "americanfootball_nfl",
-    "sport_title": "NFL"
-  },
-  {
-    "away_team": "Denver Broncos",
-    "commence_time": "2026-12-20T21:25:00Z",
-    "home_team": "Las Vegas Raiders",
-    "id": "9f507007b9c0a7082c1471a5fa841336",
-    "sport_key": "americanfootball_nfl",
-    "sport_title": "NFL"
-  },
-  {
-    "away_team": "Detroit Lions",
-    "commence_time": "2026-12-21T01:20:00Z",
-    "home_team": "Minnesota Vikings",
-    "id": "b34897a0368d570291d44e176c0c2331",
-    "sport_key": "americanfootball_nfl",
-    "sport_title": "NFL"
-  },
-  {
-    "away_team": "New England Patriots",
-    "commence_time": "2026-12-22T01:15:00Z",
-    "home_team": "Kansas City Chiefs",
-    "id": "b2759105c27a25289ea1938f290c50fd",
+    "away_team": "Houston Texans",
+    "commence_time": "2026-12-25T01:15:00Z",
+    "home_team": "Philadelphia Eagles",
+    "id": "3f226ec5402c6ec4d84a59be80c2fa67",
     "sport_key": "americanfootball_nfl",
     "sport_title": "NFL"
   }
