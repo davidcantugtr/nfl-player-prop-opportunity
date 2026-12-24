@@ -1,0 +1,26 @@
+{
+  "eligible_events": 13,
+  "game_line_rows": 1440,
+  "game_regions": [
+    "us"
+  ],
+  "generated_at": "2026-12-24T21:18:04.352184+00:00",
+  "lookahead_hours": 72,
+  "markets": [
+    "player_rush_yds",
+    "player_reception_yds"
+  ],
+  "player_prop_rows": 4430,
+  "prop_regions": [
+    "us",
+    "us_dfs"
+  ],
+  "quota": {
+    "requests_last": "4",
+    "requests_remaining": "223",
+    "requests_used": "277"
+  },
+  "season": 2026,
+  "sheet_webhook_configured": false,
+  "week": 16
+}
